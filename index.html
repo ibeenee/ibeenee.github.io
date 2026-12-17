@@ -3,6 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; style-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>Yubin Im — Soongsil University</title>
   <meta name="description" content="Yubin Im is a Ph.D. student at Soongsil University studying interpretability, AI safety, and the internal mechanisms of large language models.">
   <meta name="theme-color" content="#DEDEDE">
@@ -13,6 +15,8 @@
   <link rel="preload" href="./assets/fonts/source-serif-4.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="./assets/fonts/noto-sans-kr.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="./assets/styles.css">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-P9SRKG54P1"></script>
   <script src="./assets/main.js" defer></script>
 </head>
 <body>
@@ -36,8 +40,26 @@
       <section id="publications" aria-labelledby="publications-heading">
         <div class="section-heading">
           <h2 id="publications-heading">Publications</h2>
-          <span>2 papers / 2024—2026</span>
+          <span>3 papers / 2024—2027</span>
         </div>
+      <section class="year-group" aria-labelledby="year-2027">
+        <h3 class="year-label" id="year-2027"><span>2027</span></h3>
+        <div class="year-papers">
+          <article class="paper" aria-labelledby="title-im-etal-2027-downshift">
+            <h4 id="title-im-etal-2027-downshift">Downshift: Induction Circuits Recruit the Fastest Surviving RoPE Band</h4>
+            <p class="authors"><strong>Yubin Im</strong>, Chanjun Park, Haehyun Cho</p>
+            <p class="venue"><strong>ICLR 2027</strong><span aria-hidden="true"> · </span>15th International Conference on Learning Representations</p>
+            <div class="paper-actions">
+              <span class="action-pending">PDF (Coming soon)</span>
+              <details>
+                <summary>Abstract</summary>
+                <div class="paper-abstract"><p>In pretrained Pythia-70M, disabling the fastest rotary position embedding (RoPE) band in one previous-token head reproduces 87% of the induction-accuracy drop caused by disabling it model-wide. Yet induction forms and recruits band 1 with this rotation disabled throughout training, across independent 70M initializations and from the public 160M initialization.</p><p>Head-set knockouts at 70M and 160M verify the recruited band’s contribution to synthetic induction and held-out text prediction. Separate early-checkpoint tests at 70M support fastest-surviving-frequency allocation over fixed-index selection and establish functional dependence on the recruited rotations.</p><p>This band downshift links frequency-based recruitment to acquired functional dependence, illustrating why strong endpoint dependence need not imply developmental necessity.</p></div>
+              </details>
+              <span class="action-pending">BibTeX (Coming soon)</span>
+            </div>
+          </article>
+        </div>
+      </section>
       <section class="year-group" aria-labelledby="year-2026">
         <h3 class="year-label" id="year-2026"><span>2026</span></h3>
         <div class="year-papers">
@@ -121,7 +143,7 @@
       </section>
       </section>
       <footer class="site-footer">
-        <span>© November 2026</span>
+        <span>© December 2026</span>
         <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
       </footer>
     </main>

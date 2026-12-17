@@ -9,7 +9,7 @@
   font-family: "Noto Sans KR";
   src: url("./fonts/noto-sans-kr.woff2") format("woff2");
   font-style: normal;
-  font-weight: 400 600;
+  font-weight: 100 900;
   font-display: swap;
 }
 :root {
@@ -60,12 +60,13 @@ main { max-width: 950px; margin: auto; padding: 24px 28px 18px; }
 .paper:last-child { border-bottom: 0; }
 .paper h4 { font: 400 19px/1.35 var(--display); letter-spacing: -.015em; }
 .authors { margin-top: 7px; color: var(--muted); font-size: 12px; line-height: 1.7; }
-.authors strong { color: var(--ink); font-weight: 600; }
+.authors strong { color: #111111; font-weight: 700; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; white-space: nowrap; }
 .venue { margin-top: 3px; font-size: 12px; line-height: 1.7; }
 .venue strong { font-weight: 600; }
 .paper-actions { display: flex; align-items: baseline; flex-wrap: wrap; gap: 8px 16px; margin-top: 7px; font-size: 11px; }
 .paper-actions > a { text-decoration: none; border-bottom: 1px solid var(--accent); }
 .paper-actions > a:hover { border-bottom-color: var(--ink); }
+.paper-actions > .action-pending { color: var(--muted); }
 .paper-actions details { flex: 0 1 auto; min-width: 0; }
 .paper-actions summary { display: inline-block; list-style: none; border-bottom: 1px solid var(--accent); }
 .paper-actions summary::-webkit-details-marker { display: none; }
@@ -95,7 +96,7 @@ main { max-width: 950px; margin: auto; padding: 24px 28px 18px; }
   .paper h4 { font-size: 18px; }
 }
 @media (pointer: coarse) {
-  .contact-links a, .paper-actions > a, .paper-actions summary, .citation-tools button, .citation-tools a, .site-footer a { min-height: 44px; display: inline-flex; align-items: center; }
+  .contact-links a, .paper-actions > a, .paper-actions > .action-pending, .paper-actions summary, .citation-tools button, .citation-tools a, .site-footer a { min-height: 44px; display: inline-flex; align-items: center; }
   .paper-actions { row-gap: 0; }
 }
 @media (prefers-reduced-motion: reduce) {
